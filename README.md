@@ -185,9 +185,9 @@ Global-Video-Game-Sales-Analytics/
 
 Aspiring Data Analyst | BCA Graduate | Power BI | Excel | Python
 
-[LinkedIn](YOUR_LINKEDIN_PROFILE_URL)
+https://www.linkedin.com/in/ajay-vinod/
 
-[GitHub](YOUR_GITHUB_PROFILE_URL)
+https://github.com/ajayvinod123
 
 ---
 
